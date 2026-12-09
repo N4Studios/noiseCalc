@@ -71,6 +71,7 @@ main {
     text-align: center;
     font-size: 1.25rem;
     padding: 7px;
+    font-weight: bold;
     width: 100%;
     border-radius: 25px;
 }
