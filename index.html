@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N4-Studios | Clipboard Copy</title>
+  <script src="script.js" defer></script>
+  <style rel="stylesheet" src="style.css"></style>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+  <div id="background"></div>
+  <main id="content">
+    <h1>Clipboard Copy</h1>
+    <p>The page will attempt to copy the configured text automatically.</p>
+    <small><b>PRESS ANY KEY TO EXIT</b></small>
+    <p id="copyText"></p>
+    <div class="secondary-buttons">
+        <!-- <button id="backButton" type="button" onclick="history.back()">Go Back</button> -->
+        <button id="copyButton" type="button" autofocus>Copy to Clipboard</button>
+        <!-- <button id="closeButton" type="button" onclick="window.close()">*Close Page</button> -->
+    </div>
+    <p id="status" role="status" aria-live="polite">Preparing copy...</p>
+  </main>
+</body>
+</html>
